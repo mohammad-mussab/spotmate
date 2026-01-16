@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.pipecat.ai)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:gist.github.com)",
+      "Bash(sed:*)",
+      "Read(//home/cooky/**)",
+      "mcp__serena__onboarding",
+      "mcp__serena__list_dir",
+      "mcp__serena__check_onboarding_performed",
+      "mcp__serena__find_file",
+      "Bash(~/bin/supabase functions deploy:*)",
+      "Bash(source:*)",
+      "Bash(python:*)",
+      "Bash(ssh:*)",
+      "Bash(cat:*)",
+      "Bash(bash:*)",
+      "Bash(mkdir:*)",
+      "Bash(where:*)",
+      "Bash(findstr:*)",
+      "Bash(dir:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
